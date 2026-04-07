@@ -16,7 +16,7 @@
     "flagsmith-nodejs": "^2.4.1",
     "minio": "^7.0.32",
     "natural": "^6.1.2",
-    "node-appwrite": "^8.0.0",
+    "node-appwrite": "^8.2.0",
     "pg": "^8.8.0"
   },
   "devDependencies": {
