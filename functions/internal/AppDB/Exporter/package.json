@@ -10,7 +10,7 @@
   "author": "",
   "license": "ISC",
   "dependencies": {
-    "@aws-sdk/client-s3": "^3.441.0",
+    "@aws-sdk/client-s3": "^3.1025.0",
     "api-microservices": "^1.1.10",
     "jszip": "^3.10.1",
     "node-appwrite": "^8.0.0",
